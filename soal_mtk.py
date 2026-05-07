@@ -1,0 +1,1 @@
+mtk = eval(input('Masukan soal: '))
